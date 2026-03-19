@@ -6,6 +6,17 @@ var swiper = new Swiper(".mySwiper", {
   },
 });
 
+
+
+window.addEventListener('load', () => {
+  const loader = document.getElementById('loader');
+  const mainContent = document.getElementById('main-content');
+
+  loader.style.display = 'none';       
+  mainContent.style.display = 'block'; 
+});
+
+
 const carticon = document.querySelector(".cart-icon");
 const carttab = document.querySelector(".cart-tab");
 const closeBtn = document.querySelector(".close-btn");
